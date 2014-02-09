@@ -1,0 +1,7 @@
+The APNs [binary interface](http://developer.apple.com/library/ios/#documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/CommunicatingWIthAPS/CommunicatingWIthAPS.html#//apple_ref/doc/uid/TP40008194-CH101-SW4) is asynchronous, which in a nutshell means that when you write to the APNs it does not respond with an acknowledgement for a valid notification. Delivery errors to the device are reported back via a separate [Feedback Service](http://developer.apple.com/library/ios/#documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/CommunicatingWIthAPS/CommunicatingWIthAPS.html#//apple_ref/doc/uid/TP40008194-CH101-SW4).
+
+The catch is that the APNs _does_ respond after a write if the notification payload is **_invalid_**. A payload is invalid if the notification binary payload itself is malformed, not that it could not be delivered to the device. For any library wanting to record these invalid payload errors - like rpush does - it must wait for a response after _every_ notification is sent. Because the APNs will only respond for an invalid notification, the only way to avoid waiting for infinity when a **_valid_** notification is sent is to use a timeout.
+
+With only a single connection and an error check timeout of half a second and 10,000 notifications to deliver... well, you're going to be waiting for a long time. With multiple connections, we can improve that by sending multiple notifications concurrently.
+
+Apple really ruined what could have been a very easy to use protocol :(
