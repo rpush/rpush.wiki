@@ -1,6 +1,6 @@
 ### General
 * [Configuration](wiki/Configuration)
-* [Upgrading from 2.x to 3.0](wiki/Upgrading-from-version-2.x-to-3.0)
+* [Moving from Rapns](wiki/Moving-from-Rapns-to-Rpush)
 * [Deploying to Heroku](wiki/Heroku)
 * [Hot App Updates](wiki/Hot-App-Updates)
 * [Signals](wiki/Signals)
@@ -8,6 +8,7 @@
 * [Push API](wiki/Push-API)
 * [Embedding API](wiki/Embedding-API)
 * [Implementing your own storage backend](wiki/Implementing-your-own-storage-backend)
+* [Upgrading from 2.x to 3.0](wiki/Upgrading-from-version-2.x-to-3.0)
 
 ### Apple Push Notification Service
 * [Generating Certificates](wiki/Generating-Certificates)
