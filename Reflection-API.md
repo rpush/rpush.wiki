@@ -1,6 +1,6 @@
 The Reflection API aims to provide a means to hook into parts of Rpush execution. Possible uses are custom error notifications, performance and throughput monitoring.
 
-If you have used the Rails generator `rails g rpush` you should see the bollow example in your `config/initializers/rpush.rb` file.
+If you have used the Rails generator `rails g rpush` you should see the bellow example in your `config/initializers/rpush.rb` file.
 
 ```ruby
 Rpush.reflect do |on|
