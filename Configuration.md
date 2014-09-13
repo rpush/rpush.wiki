@@ -106,8 +106,8 @@ Rpush.reflect do |on|
 
  # Called when the GCM returns a canonical registration ID.
  # You will need to replace old_id with canonical_id in your records.
- # on.gcm_canonical_id do |old_id, canonical_id|
- # end
+ on.gcm_canonical_id do |old_id, canonical_id|
+ end
 
  # Called when the GCM returns a failure that indicates an invalid registration id.
  # You will need to delete the registration_id from your records.
@@ -116,8 +116,12 @@ Rpush.reflect do |on|
 
  # Called when an SSL certificate will expire within 1 month.
  # Implement on.error to catch errors raised when the certificate expires.
- # on.ssl_certificate_will_expire do |app, expiration_time|
- # end
+ on.ssl_certificate_will_expire do |app, expiration_time|
+ end
+
+ # Called when an SSL certificate has been revoked.
+ on.ssl_certificate_revoked do |app, error|
+ end
 
  # Called when the ADM returns a canonical registration ID.
  # You will need to replace old_id with canonical_id in your records.
