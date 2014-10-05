@@ -14,7 +14,6 @@
 
 ### Apple Push Notification Service
 * [Generating Certificates](wiki/Generating-Certificates)
-* [Notification Options](wiki/APNs-Notification-Options)
 * [Advanced APNs Features](wiki/Advanced-APNs-Features)
 * [APNs Delivery Failure Handling](wiki/APNs-Delivery-Failure-Handling)
 * [Why open multiple connections to the APNs?](wiki/Why-open-multiple-connections-to-the-APNs%3F)
