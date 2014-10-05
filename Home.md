@@ -1,4 +1,6 @@
 ### General
+* [Using Redis](wiki/Using-Redis)
+* [Using ActiveRecord](wiki/Using-ActiveRecord)
 * [Configuration](wiki/Configuration)
 * [Moving from Rapns](wiki/Moving-from-Rapns-to-Rpush)
 * [Deploying to Heroku](wiki/Heroku)
