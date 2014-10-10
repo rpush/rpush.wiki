@@ -5,7 +5,7 @@ You need to assign to `Rpush::Daemon.store` your own object that implements the 
 For example, in `config/initializers/rpush.rb`:
 
 ```ruby
-Rpush.require_for_daemon
+require 'rpush/daemon'
 Rpush::Daemon.store = MyStore.new
 ```
 
