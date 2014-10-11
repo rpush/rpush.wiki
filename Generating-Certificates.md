@@ -15,6 +15,13 @@
 
     openssl pkcs12 -clcerts -in cert.p12 -out <environment>.pem
 
+> If encounter errors, use:
+
+> openssl x509 -inform der -in certificate.cer -out certificate.pem
+
+> See https://www.sslshopper.com/ssl-converter.html
+
+
 ## Linux
 
 Exporting to p12 (steps 1 to 5 above):
