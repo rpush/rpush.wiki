@@ -5,7 +5,7 @@ This isn't an exhaustive guide to Heroku, I assume your Rails app is already dep
 echo 'gem "rpush"' >> Gemfile
 bundle
 rails g rpush
-echo 'rpush: bundle exec rpush $RACK_ENV -f' >> Procfile
+echo 'rpush: bundle exec rpush start -e $RACK_ENV -f' >> Procfile
 git add -A
 git commit -am "Adding rpush."
 git push heroku master
