@@ -31,10 +31,20 @@ Rpush.reflect do |on|
   # on.notification_failed do |notification|
   # end
 
+  # Called when the notification delivery failed and only the notification ID
+  # is present in memory.
+  # on.notification_id_failed do |app, notification_id, error_code, error_description|
+  # end
+
   # Called when a notification will be retried at a later date.
   # Call 'deliver_after' on the notification for the next delivery date
   # and 'retries' for the number of times this notification has been retried.
   # on.notification_will_retry do |notification|
+  # end
+
+  # Called when a notification will be retried and only the notification ID
+  # is present in memory.
+  # on.notification_id_will_retry do |app, notification_id, retry_after|
   # end
 
   # Called when a TCP connection is lost and will be reconnected.
@@ -68,9 +78,21 @@ Rpush.reflect do |on|
   # on.ssl_certificate_will_expire do |app, expiration_time|
   # end
 
+  # Called when an SSL certificate has been revoked.
+  # on.ssl_certificate_revoked do |app, error|
+  # end
+
   # Called when the ADM returns a canonical registration ID.
   # You will need to replace old_id with canonical_id in your records.
   # on.adm_canonical_id do |old_id, canonical_id|
+  # end
+
+  # Called when Failed to deliver to ADM. Check the 'reason' string for further
+  # explanations.
+  #
+  # If the reason is the string 'Unregistered', you should remove
+  # this registration id from your records.
+  # on.adm_failed_to_recipient do |notification, registration_id, reason|
   # end
 
   # Called when an exception is raised.
