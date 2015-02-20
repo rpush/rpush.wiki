@@ -9,6 +9,7 @@
 * [Reflection API](wiki/Reflection-API)
 * [Push API](wiki/Push-API)
 * [Embedding API](wiki/Embedding-API)
+* [Writing a Plugin](wiki/Writing-a-Plugin)
 * [Implementing your own storage backend](wiki/Implementing-your-own-storage-backend)
 * [Upgrading from 2.x to 3.0](wiki/Upgrading-from-version-2.x-to-3.0)
 
