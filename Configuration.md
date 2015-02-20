@@ -14,9 +14,6 @@ Rpush.configure do |config|
   # Frequency in seconds to check for new notifications.
   config.push_poll = 2
 
-  # Frequency in seconds to check for feedback
-  config.feedback_poll = 60
-
   # The maximum number of notifications to load from the store every `push_poll` seconds.
   # If some notifications are still enqueued internally, Rpush will load the batch_size less
   # the number enqueued. An exception to this is if the service is able to receive multiple
@@ -34,6 +31,8 @@ Rpush.configure do |config|
   # Define a custom logger.
   # config.logger = MyLogger.new
 
+  # config.apns.feedback_receiver.enabled = true
+  # config.apns.feedback_receiver.frequency = 60
  end
 
 Rpush.reflect do |on|
@@ -108,28 +107,28 @@ Rpush.reflect do |on|
 
   # Called when an SSL certificate will expire within 1 month.
   # Implement on.error to catch errors raised when the certificate expires.
-  # on.ssl_certificate_will_expire do |app, expiration_time|
-  # end
+  on.ssl_certificate_will_expire do |app, expiration_time|
+  end
 
   # Called when an SSL certificate has been revoked.
-  # on.ssl_certificate_revoked do |app, error|
-  # end
+  on.ssl_certificate_revoked do |app, error|
+  end
 
   # Called when the ADM returns a canonical registration ID.
   # You will need to replace old_id with canonical_id in your records.
-  # on.adm_canonical_id do |old_id, canonical_id|
-  # end
+  on.adm_canonical_id do |old_id, canonical_id|
+  end
 
   # Called when Failed to deliver to ADM. Check the 'reason' string for further
   # explanations.
   #
   # If the reason is the string 'Unregistered', you should remove
   # this registration id from your records.
-  # on.adm_failed_to_recipient do |notification, registration_id, reason|
-  # end
+  on.adm_failed_to_recipient do |notification, registration_id, reason|
+  end
 
   # Called when an exception is raised.
-  # on.error do |error|
-  # end
+  on.error do |error|
+  end
 end
 ```
