@@ -18,7 +18,7 @@ plugin.configure do |config|
 end
 ```
 
-Here config is an instance of an `OpenStruct`, so you can assign anything you like to it. This allows you to expose configuration options to users of your plugin. If, say someone didn't want your plugin to run in awesome mode, they'd disable the option in their `rpush.rb` like so:
+Here config is an instance of an `OpenStruct`, so you can assign anything you like to it. This allows you to expose configuration options to users of your plugin. If someone didn't want your plugin to run in awesome mode, they'd disable the option in their `rpush.rb` like so:
 
 ```ruby
 Rpush.configure do |config|
