@@ -1,6 +1,6 @@
 Plugins are essentially a thin wrapper around the [Reflection API](https://github.com/rpush/rpush/wiki/Reflection-API) packaged up for others to use.
 
-Lets take a look at an example:
+Let's take a look at an example:
 
 ```ruby
 plugin = Rpush.plugin(:my_plugin)
