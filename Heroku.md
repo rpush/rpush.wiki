@@ -1,10 +1,10 @@
 This isn't an exhaustive guide to Heroku, I assume your Rails app is already deployed there!
 
 ## Install rpush
-```
+```sh
 echo 'gem "rpush"' >> Gemfile
 bundle
-rails g rpush
+rpush init
 echo 'rpush: bundle exec rpush start -e $RACK_ENV -f' >> Procfile
 git add -A
 git commit -am "Adding rpush."
@@ -27,5 +27,3 @@ Loading production environment (Rails 3.2.6)
 `heroku scale rpush=1`
 
 Check it's running with `heroku ps` and `heroku logs`.
-
-**NOTE: It is important you only run a single instance of rpush. More than one will likely result in notifications being sent more than once.**
