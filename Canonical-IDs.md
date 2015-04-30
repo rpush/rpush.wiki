@@ -8,7 +8,7 @@ Rpush.reflect do |on|
   # You will need to replace old_id with canonical_id in your records.
   on.gcm_canonical_id do |old_id, canonical_id|
    # Example code if you have a Class 'Device' with an attribute 'registration_id':
-   d = Device.find_by(registration_id: old_id)
+   d = Device.find_by_registration_id(old_id)
    d.update_attributes(registration_id: canonical_id)
   end
 end
