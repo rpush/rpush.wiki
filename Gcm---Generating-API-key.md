@@ -1,7 +1,7 @@
 ## Google Cloud Messaging (GCM)
 
 1. Open up Google Developer Panel (https://console.developers.google.com). 
-2. Create a project, on the first page there's `#ID`, that's your `SenderID`. 
+2. Create a project, on the first page there's `#ID`: That's your `SenderID`. 
 3. Create a `server API key` `XXXXXXXXXXXXXX_XXXXXXXXXXXX_XXXXXXXXXXX`
 
 
