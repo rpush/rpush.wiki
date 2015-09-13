@@ -11,4 +11,4 @@
 
 
 
-**App #ID** goes in your mobile APP, **API key** goes to your server to dispatch notifications.
+**App #ID** goes in your mobile APP, **API key** goes to `rpush` server to dispatch notifications.
