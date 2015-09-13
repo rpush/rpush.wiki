@@ -21,6 +21,7 @@
 * [Silent failures might be dropped connections](wiki/Dropped-connections)
 
 ### Google Cloud Messaging
+* [Generating Keys](wiki/Gcm---Generating-API-key)
 * [Notification Options](wiki/Gcm-notification-options)
 * [Canonical IDs](wiki/Canonical-IDs)
 * [Delivery Failures & Retries](wiki/Delivery-Failures-&-Retries)
