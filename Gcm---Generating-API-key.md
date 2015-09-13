@@ -5,4 +5,4 @@
 3. Go to **API > Credentials**, create a `server API key` `XXXXXXXXXXXXXX_XXXXXXXXXXXX_XXXXXXXXXXX`
 
 
-App ID goes in your mobile APP, server key goes to your server to send notifications.
+**App #ID** goes in your mobile APP, **API key** goes to your server to dispatch notifications.
