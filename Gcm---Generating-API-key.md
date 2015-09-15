@@ -10,5 +10,6 @@
 4. Go to **API > Credentials**, create a `server API key` 'XXXXX...' (39 chars).
 
 
+**App #ID** goes in your mobile APP.
 
-**App #ID** goes in your mobile APP, **API key** goes to `rpush` server to dispatch notifications.
+**API key** goes in `rpush` to send notifications.
