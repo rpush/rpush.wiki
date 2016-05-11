@@ -1,4 +1,4 @@
-Android docs: [Canonical IDs](http://developer.android.com/google/gcm/adv.html#canonical).
+Android docs: [Canonical IDs](https://developers.google.com/cloud-messaging/registration#canonical-ids).
 
 GCM under certain situations will require you to update your registration IDs. You must listen for these events and update your records accordingly. Rpush provides a reflection hook for you to implement:
 
