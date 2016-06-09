@@ -13,9 +13,9 @@ heroku run rake db:migrate
 ```
 rpush is now installed, but we need to create an `Rpush::App` before we start it.
 ```
-$ heroku run console
+$ heroku run rails console
 Running console attached to terminal... up, run.1
-Loading production environment (Rails 3.2.6)
+Loading production environment (Rails 4.2.6)
 >> app = Rpush::Apns::App.new
 >> app.name = "my_app"
 >> app.environment = "production" # APNs environment.
