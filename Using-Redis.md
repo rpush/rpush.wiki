@@ -4,3 +4,18 @@ Redis support is implemented using [Modis](https://github.com/ileitch/modis), so
 * Set `config.client = :redis` in `rpush.rb`.
   * Set `config.redis_options` if needed.
 * That's it!
+
+## Important
+
+Rpush leaves completed notifications in Redis. If you do not clear them out, Redis will eventually fill up and run out of memory.
+
+We handle this via a daily job that sets the expiration of completed notifications:
+
+```    
+    redis.keys('rpush:notifications:*').each do |key|
+      next unless redis.ttl(key) == -1
+      next unless redis.type(key) == 'hash'
+      next if redis.hget(key, 'delivered').nil?
+      redis.expire(key, 24.hours.to_i)
+    end
+```
