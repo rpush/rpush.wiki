@@ -25,7 +25,7 @@ Then open your .cer with Keychain Access, either by double-clicking it or by dra
 
 **Converting your .p12 into a .pem**
 
-Convert the .p12 certificate to a .pem, where `<environment>` should be `sandbox` or `production`, depending on the certificate you exported.
+Convert the .p12 certificate to a .pem, where `<environment>` should be `development` or `production`, depending on the certificate you exported.
 
 Without a password:
 
