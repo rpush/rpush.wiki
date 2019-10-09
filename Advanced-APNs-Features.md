@@ -15,7 +15,7 @@ There might be some cases where you'll need to add extra headers to the APNS cal
 
 To include a custom header, simply include the `headers` hash on your notification payload:
 
-```
+```ruby
 n = Rpush::Apnsp8::Notification.new
 n.data = {
   'headers' => {
