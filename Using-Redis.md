@@ -7,6 +7,15 @@ Redis support is implemented using [Modis](https://github.com/ileitch/modis), so
 
 ## Important
 
+### find_by_name cannot be used in rpush-redis
+
+You can use the following method instead:
+```ruby
+Rpush::Gcm::App.where(name: 'android_app').first
+```
+
+### Database Cleanup
+
 Rpush leaves completed notifications in Redis. If you do not clear them out, Redis will eventually fill up and run out of memory.
 
 We handle this via a daily job that sets the expiration of completed notifications:
