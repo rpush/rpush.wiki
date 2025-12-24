@@ -28,3 +28,5 @@ We handle this via a daily job that sets the expiration of completed notificatio
       redis.expire(key, 24.hours.to_i)
     end
 ```
+
+However, there is a known issue that Modis index `rpush:notifications:all` will continue to grow. See https://github.com/rpush/rpush/issues/744.
